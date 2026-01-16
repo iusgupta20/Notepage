@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Note</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Simple Notepad</h1>
+            <button class="save-btn" id="saveButton">Save Note</button>
+        </header>
+        
+        <div class="write-note-section">
+            <h2 class="section-title">Write Your Note</h2>
+            <textarea id="noteInput" placeholder="Think and write here, then do it."></textarea>
+        </div>
+        
+        <div class="saved-notes-section">
+            <h2 class="section-title">Saved Notes</h2>
+            <div class="notes-container" id="notesContainer">
+                <div class="empty-notes">No notes saved yet. Write a note above and click "Save Note"!</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
